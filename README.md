@@ -1,0 +1,13 @@
+# The Worst Sentence in a Code Review
+
+An entry for the make.fun bounty "The Worst Sentence in a Code Review": a single
+line, the worst sentence someone could hear in a code review, written as the
+line itself. The program writes that one sentence to `/output/entry.txt` —
+a reviewer stamping approval on a change they never actually read, betrayed
+by their own cheerful honesty about the diff.
+
+Bounty: https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f
+
+![Bounty](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f.svg)
+![Rank](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/muherilobak-web/worst-sentence-code-review/rank.svg)
+![Reward](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/muherilobak-web/worst-sentence-code-review/reward.svg)
